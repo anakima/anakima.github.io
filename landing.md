@@ -1,5 +1,5 @@
 ---
-title: about anaki.ma
+title: about anakima
 layout: landing
 description: "\"The best illusions that we make<br />Got a warmth that we don't fake\"<br /><i><a target='blank' href='https://www.youtube.com/watch?v=Nz2MY2Ogf0U'>Warhaus - The Good Lie</a></i>"
 image: assets/images/landing.jpg

@@ -1,10 +1,9 @@
 # site settings
-title: anaki.ma
+title: anakima
 subtitle: a virtual page for a virtual person
-email: mail@anaki.ma
-description: I'm not really sure why I made this page,<br/>though I really wanted the domain.
+description: I'm not really sure why I made this page.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://anaki.ma" # the base hostname & protocol for your site
+url: "https://anakima.github.io" # the base hostname & protocol for your site
 author: anakima
 #street_address: 1234 Somewhere Road
 #city: Nashville
